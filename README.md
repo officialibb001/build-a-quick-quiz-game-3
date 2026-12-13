@@ -1,2 +1,3 @@
-# build-a-quick-quiz-game-3
-Build a quick quiz game, built with GoodBuild
+# Build a quick quiz game
+
+Built with [GoodBuild](https://goodbuildit.xyz). Edits made in GoodBuild are pushed here automatically.
